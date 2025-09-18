@@ -17,7 +17,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
-        url: uploads/resume.pdf
+        url: uploads/CV.pdf
       headings:
         about: ''
         education: ''
@@ -34,9 +34,9 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
+        I'm a Pure and Applied Mathematician interested in dynamical systems, theormodynamics, finite elements, operator theory, and fractals. I recently obtained my Ph.D. in Applied Mathematics at UConn, and I am excited to apply these skills to many different areas in academia or industry. I blog about numerical analysis, dynamical systems, data science, and whatever else I find interesting at the time.
 
-        I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
+        I apply a range of quantitative methods to comprehensively investigate the impact and effectiveness of various mathematical models to real life scenarios. There are a billion things I would like to learn, and I will get through them one at time.
 
         Please reach out to collaborate 😃
     design:

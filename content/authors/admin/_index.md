@@ -1,13 +1,13 @@
 ---
 # Display name
-title: Alex Johnson
+title: Erik Wendt
 
 # Name pronunciation (optional)
 name_pronunciation: ''
 
 # Full name (for SEO)
-first_name: Alex
-last_name: Johnson
+first_name: Erik
+last_name: Wendt
 
 # Pronouns (optional)
 pronouns: he/him
@@ -23,80 +23,90 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Senior AI Research Scientist
+role: Applied Mathematics Researcher
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: University of Connecticut
+    url: https://math.uconn.edu
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:alex.johnson@meta.com'
+    url: 'mailto:erik.wendt@uconn.edu'
     label: E-mail Me
-  - icon: brands/x
-    url: https://twitter.com/AlexAIResearch
   - icon: brands/github
-    url: https://github.com/alexjohnsonai
+    url: https://github.com/erikwendtmath/
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/alexjohnsonai/
+    url: https://www.linkedin.com/in/erik-wendt-119a3017a/
   - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=alexjohnson
-  - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://scholar.google.com/citations?user=SdYOV40AAAAJ&hl=en
+  # - icon: academicons/orcid
+  #   url: https://orcid.org/0000-0002-1825-0097
 
 interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+  - Dynamical Systems
+  - Numerical Analysis
+  - Ergodic Theory
+  - Thermodynamic Formalism
+  - Conformal Fractals
+  - Finite Element Methods
+  - Machine Learning
 
 education:
-  - area: PhD Computer Science (AI Focus)
-    institution: Stanford University
-    date_start: 2015-09-01
-    date_end: 2019-06-30
+  - area: Ph.D. Applied Mathematics
+    institution: University of Connecticut
+    date_start: 2019-08-22
+    date_end: 2025-07-25
     summary: |
-      Thesis on _Scaling Laws for Neural Language Models_. Supervised by Prof. Andrew Ng. Published 5 papers in NeurIPS and ICML, with 2 best paper awards.
-    button:
-      text: 'Read Thesis'
-      url: 'https://example.com/thesis.pdf'
-  - area: MS Computer Science
-    institution: Carnegie Mellon University
-    date_start: 2013-09-01
-    date_end: 2015-05-31
+      Thesis establishing rigorous Hausdorff dimension bounds on conformal fractals, applying
+      dynamical systems theory, thermodynamic formalism, and finite element methods. 
+    # button:
+    #   text: 'Read Thesis'
+    #   url: 'https://example.com/thesis.pdf'
+  - area: BA Mathematics
+    institution: Gettysburg College
+    date_start: 2015-08-24
+    date_end: 2019-05-20
     summary: |
-      GPA: 4.0/4.0
+      GPA: 3.7/4.0
 
-      Specialized in machine learning and robotics.
-  - area: BS Computer Science
-    institution: MIT
-    date_start: 2009-09-01
-    date_end: 2013-05-31
-    summary: |
-      GPA: 3.9/4.0
-
-      Minored in Mathematics. President of AI Club.
+      Vice President of Pi Mu Epsilon.
 
 work:
-  - position: Senior AI Research Scientist
-    company_name: Meta AI
-    company_url: 'https://ai.meta.com/'
+  - position: Graduate Research Assistant
+    company_name: University of Connecticut
+    company_url: 'https://uconn.edu'
     company_logo: ''
-    date_start: 2020-01-01
+    date_start: 2019-08-24
     date_end: ''
     summary: |2-
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models. 50+ citations in 3 years.
-  - position: AI Research Intern
-    company_name: OpenAI
-    company_url: 'https://openai.com/'
+      Researched dynamical systems and taught in fulfillment of a Ph.D. in Applied Mathematics
+  - position: REU Participant
+    company_name: Lamar University
+    company_url: 'https://lamar.edu'
     company_logo: ''
-    date_start: 2019-06-01
-    date_end: 2019-12-31
+    date_start: 2018-06-10
+    date_end: 2018-08-10
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      Performed research developing a minimum entropy clustering algorithm for fucntional data.
+  - position: Summer Researcher
+    company_name: Gettysburg College
+    company_url: 'https://gettysburg.edu'
+    company_logo: ''
+    date_start: 2017-05-05
+    date_end: 2017-07-10
+    summary: |
+      Found the first class of chaotic solutions to state-dependent differential delay equations.
+  - position: MIRTHE REU Participant
+    company_name: Princeton University
+    company_url: 'https://princeton.edu'
+    company_logo: ''
+    date_start: 2016-05-20
+    date_end: 2016-08-05
+    summary: |
+      Programmed a PID controller on a FPGA to stabilize the laser voltage about a fixed point.
 
 # Skills
 # Add your own SVG icons to `assets/media/icons/`
@@ -111,7 +121,7 @@ skills:
         description: ''
         percent: 100
         icon: chart-bar
-      - name: Cloud Computing (AWS/GCP)
+      - name: High Perfomance Computing
         description: ''
         percent: 85
         icon: cloud
@@ -119,15 +129,15 @@ skills:
     color: '#eeac02'
     color_border: '#f0bf23'
     items:
-      - name: Hiking in the Rockies
+      - name: Swing Dancing
         description: ''
         percent: 80
         icon: person-simple-walk
-      - name: Building Custom PCs
+      - name: Cooking
         description: ''
         percent: 90
         icon: cpu-chip
-      - name: Sci-Fi Reading
+      - name: Reading
         description: ''
         percent: 70
         icon: book-open
@@ -135,35 +145,42 @@ skills:
 languages:
   - name: English
     percent: 100
-  - name: Spanish
-    percent: 50
+#   - name: Spanish
+#     percent: 50
 
 # Awards.
 #   Add/remove as many awards below as you like.
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
-  - title: Best Paper Award
-    url: https://neurips.cc/
-    date: '2022-12-01'
-    awarder: NeurIPS
+  - title: Doctoral Dissertation Fellowship
+    url: https://math.uconn.edu
+    date: '2025-05-01'
+    awarder: University of Connecticut
     icon: hero/trophy
     summary: |
-      Awarded for groundbreaking work on efficient training of large models.
-  - title: AI Innovation Grant
-    url: https://www.nsf.gov/
-    date: '2021-06-15'
-    awarder: National Science Foundation
-    icon: hero/currency-dollar
+      UConn fellowship for summer dissertation work.
+  - title: Summer Research Fellowship
+    url: https://math.uconn.edu
+    date: '2021-05-01'
+    awarder: University of Connecticut
+    icon: hero/trophy
     summary: |
-      $500,000 grant for research in ethical AI development.
-  - title: Outstanding PhD Thesis
-    url: https://www.stanford.edu/
-    date: '2019-06-30'
-    awarder: Stanford University
-    icon: hero/academic-cap
+      Mathematics department fellowship at UConn.
+  - title: J. Rogers Musselman Award
+    url: 'https://gettysburg.edu'
+    awarder: Gettysburg College
+    date: '2018-10-10'
+    icon: hero/trophy
     summary: |
-      Recognized for contributions to scaling laws in deep learning.
+      An award for the most advanced senior mathematics major at Gettysburg College.
+  - title: Baum Mathematical Prize
+    url: 'https://gettysburg.edu'
+    awarder: Gettysburg College
+    date: '2017-04-10'
+    icon: hero/trophy
+    summary: |
+      An award for the most advanced sophomore mathematics major at Gettysburg College.
 ---
 
-Alex Johnson is a Senior AI Research Scientist at Meta AI, where he leads groundbreaking work on large language models and multimodal systems. His research has been published in top conferences like NeurIPS and ICML, with over 10,000 citations. Alex is passionate about pushing the boundaries of AI while ensuring ethical development. Outside of work, he enjoys hiking in the Rockies, building custom PCs, and mentoring the next generation of AI talent.
+Erik Wendt is an Applied Mathematician who recently graduated with a Ph.D. from the University of Connecticut. His research focuses on combining ideas from Applied Mathematics and Pure Mathematics, using each area to enhance the other. Additionally, he is a dedicated educator, who was lead instructor for more than 10 different courses in his time at UConn. Outside of work, Erik is an avid lindy hopper, trombone player, hiker, and reader. 

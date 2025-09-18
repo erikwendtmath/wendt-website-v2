@@ -26,6 +26,9 @@ marketing:
     google: ''
     baidu: ''
 
+# Site icon
+
+
 # Site header
 header:
   navbar:
@@ -35,7 +38,7 @@ header:
     show_search: true
     show_theme_chooser: true
     logo:
-      text: 'Your Name'
+      text: 'Erik Wendt, Ph.D.'
 
 # Site footer
 footer:
@@ -55,6 +58,6 @@ locale:
 # Site features
 features:
   math:
-    enable: false
+    enable: true
   privacy_pack:
     enable: false

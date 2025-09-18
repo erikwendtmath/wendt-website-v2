@@ -1,18 +1,16 @@
 ---
-title: 📈 Communicate your results effectively with the best data visualizations
-summary: Use popular tools such as Plotly, Mermaid, and data frames.
+title: 📈 Graduation
+summary: I recently graduated with a Ph.D. in Applied
 date: 2023-10-25
 authors:
   - admin
 tags:
-  - Hugo
-  - Hugo Blox
-  - Markdown
+  - Graduation
 image:
   caption: 'Image credit: [**Unsplash**](https://unsplash.com)'
 ---
 
-Hugo Blox is designed to give technical content creators a seamless experience. You can focus on the content and Hugo Blox handles the rest.
+<!-- Hugo Blox is designed to give technical content creators a seamless experience. You can focus on the content and Hugo Blox handles the rest.
 
 Use popular tools such as Plotly, Mermaid, and data frames.
 
@@ -152,6 +150,6 @@ Save your spreadsheet as a CSV file in your page's folder and then render it by 
 
 renders as
 
-{{< table path="results.csv" header="true" caption="Table 1: My results" >}}
+{{< table path="results.csv" header="true" caption="Table 1: My results" >}} -->
 
 ## Did you find this page helpful? Consider sharing it 🙌
